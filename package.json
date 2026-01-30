@@ -1,0 +1,26 @@
+{
+  "name": "weather-cli",
+  "version": "1.0.0",
+  "description": "A simple Node.js CLI that fetches current weather using Open-Meteo APIs",
+  "type": "module",
+  "bin": {
+    "weather": "./bin/weather.js"
+  },
+  "scripts": {
+    "start": "node init && node ./bin/weather.js",
+    "test": "node ./bin/weather.js --help"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "weather",
+    "cli",
+    "open-meteo"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.0.0"
+  }
+}
